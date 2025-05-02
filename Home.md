@@ -1,3 +1,5 @@
+🧠 k3d‐gpu Wiki
+
 Welcome to the official GitHub Wiki for **`k3d-gpu`** — a Docker-based framework to run GPU-enabled Kubernetes workloads using k3d and NVIDIA CUDA images.
 
 This wiki serves as comprehensive documentation to help you:
