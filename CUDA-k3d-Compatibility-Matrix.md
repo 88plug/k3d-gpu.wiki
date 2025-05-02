@@ -1,5 +1,3 @@
-## CUDA + k3d Compatibility Matrix
-
 | CUDA Version | Compatible Ubuntu Base | Notes               |
 |--------------|------------------------|---------------------|
 | 12.8.1       | ubuntu24.04            | Used by default     |

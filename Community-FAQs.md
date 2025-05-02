@@ -1,5 +1,3 @@
-## Community FAQs
-
 ## Can I use this with PyTorch or TensorFlow?
 Yes — any CUDA-capable container will work as long as the cluster is GPU-aware.
 
