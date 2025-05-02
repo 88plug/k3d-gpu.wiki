@@ -1,4 +1,4 @@
-# CUDA + k3d Compatibility Matrix
+## CUDA + k3d Compatibility Matrix
 
 | CUDA Version | Compatible Ubuntu Base | Notes               |
 |--------------|------------------------|---------------------|

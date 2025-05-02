@@ -1,4 +1,4 @@
-# CI/CD Integration for GPU Containers
+## CI/CD Integration for GPU Containers
 
 Use GitHub Actions to verify image builds:
 

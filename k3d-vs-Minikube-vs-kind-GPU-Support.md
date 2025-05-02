@@ -1,4 +1,4 @@
-# Comparing k3d vs Minikube vs kind (GPU Support)
+## Comparing k3d vs Minikube vs kind (GPU Support)
 
 | Feature            | k3d-gpu     | Minikube (w/ GPU addon) | kind (w/ hacks)       |
 |--------------------|-------------|--------------------------|------------------------|
