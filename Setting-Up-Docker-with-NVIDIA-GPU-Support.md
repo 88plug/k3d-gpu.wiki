@@ -1,5 +1,3 @@
-# Setting Up Docker with NVIDIA GPU Support
-
 ## Step 1: Install NVIDIA Drivers
 Download and install the latest driver from [nvidia.com/drivers](https://www.nvidia.com/Download/index.aspx)
 

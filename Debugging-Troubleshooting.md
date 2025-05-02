@@ -1,5 +1,3 @@
-# Debugging & Troubleshooting
-
 ## Pod Fails to Start
 - Make sure the device plugin is installed.
 - Check with `kubectl describe pod` for GPU resource errors.
