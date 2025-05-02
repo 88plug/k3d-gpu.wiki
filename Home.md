@@ -10,14 +10,14 @@ Whether you're a machine learning engineer, DevOps specialist, or developer look
 
 Click any page below to learn more:
 
-- 🏁 [Getting Started](Getting-Started-with-k3d-gpu.md): Create your first GPU-enabled k3d cluster.
-- ⚙️ [Docker GPU Setup](Setting-Up-Docker-with-NVIDIA-GPU-Support.md): Ensure your Docker installation is GPU-ready.
-- 📦 [CUDA Compatibility Matrix](CUDA-k3d-Compatibility-Matrix.md): Learn which CUDA + Ubuntu base images are supported.
-- 🧪 [Debugging & Troubleshooting](Debugging-Troubleshooting.md): Fix common issues with GPU visibility and device plugins.
-- 📊 [k3d vs Minikube vs kind](k3d-vs-Minikube-vs-kind-GPU-Support.md): Compare performance, usability, and support across local K8s platforms.
-- 🤖 [CI/CD Integration](CI-CD-Integration-for-GPU-Containers.md): Automate builds and GPU validation in GitHub Actions.
-- 🙋 [Community FAQs](Community-FAQs.md): Answers to the most common setup and usage questions.
-- 🔗 [See Also](See-Also.md): References, further reading, and related tools.
+- 🏁 [Getting Started](Getting-Started-with-k3d-gpu): Create your first GPU-enabled k3d cluster.
+- ⚙️ [Docker GPU Setup](Setting-Up-Docker-with-NVIDIA-GPU-Support): Ensure your Docker installation is GPU-ready.
+- 📦 [CUDA Compatibility Matrix](CUDA-k3d-Compatibility-Matrix): Learn which CUDA + Ubuntu base images are supported.
+- 🧪 [Debugging & Troubleshooting](Debugging-Troubleshooting): Fix common issues with GPU visibility and device plugins.
+- 📊 [k3d vs Minikube vs kind](k3d-vs-Minikube-vs-kind-GPU-Support): Compare performance, usability, and support across local K8s platforms.
+- 🤖 [CI/CD Integration](CI-CD-Integration-for-GPU-Containers): Automate builds and GPU validation in GitHub Actions.
+- 🙋 [Community FAQs](Community-FAQs): Answers to the most common setup and usage questions.
+- 🔗 [See Also](See-Also): References, further reading, and related tools.
 
 ---
 
