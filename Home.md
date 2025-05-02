@@ -1,4 +1,4 @@
-k3d‐gpu Wiki
+# 🧠 k3d-gpu Wiki
 
 Welcome to the official GitHub Wiki for **`k3d-gpu`** — a Docker-based framework to run GPU-enabled Kubernetes workloads using k3d and NVIDIA CUDA images.
 
@@ -13,13 +13,14 @@ This wiki serves as comprehensive documentation to help you:
 
 ## 📚 Wiki Navigation
 
-- [🏁 Getting Started](./Getting_Started_with_k3d-gpu.md)
-- [⚙️ Docker GPU Setup](./Setting_Up_Docker_with_NVIDIA_GPU_Support.md)
-- [📦 CUDA Compatibility Matrix](./CUDA_k3d_Compatibility_Matrix.md)
-- [🧪 Debugging & Troubleshooting](./Debugging_Troubleshooting.md)
-- [📊 k3d vs Minikube vs kind](./k3d_vs_Minikube_vs_kind_GPU_Support.md)
-- [🤖 CI/CD Integration](./CI_CD_Integration_for_GPU_Containers.md)
-- [🙋 Community FAQs](./Community_FAQs.md)
+- [🏁 Getting Started](Getting-Started-with-k3d-gpu.md)
+- [⚙️ Docker GPU Setup](Setting-Up-Docker-with-NVIDIA-GPU-Support.md)
+- [📦 CUDA Compatibility Matrix](CUDA-k3d-Compatibility-Matrix.md)
+- [🧪 Debugging & Troubleshooting](Debugging-and-Troubleshooting.md)
+- [📊 k3d vs Minikube vs kind](k3d-vs-Minikube-vs-kind-GPU-Support.md)
+- [🤖 CI/CD Integration](CI-CD-Integration-for-GPU-Containers.md)
+- [🙋 Community FAQs](Community-FAQs.md)
+- [🔗 References](See-Also.md)
 
 ---
 
